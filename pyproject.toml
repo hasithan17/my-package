@@ -1,0 +1,14 @@
+[project]
+name = "my-package"
+version = "0.1.0"
+description = "Generate Fibonacci sequences from the terminal or Python."
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+my-package = "my_package.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
